@@ -1,0 +1,45 @@
+= Modo MVP: Rapid Software Prototype Proposal
+:author: Development Team
+:revdate: 2025-01-27
+:doctype: article
+:icons: font
+:pdf-page-size: A4
+:pdf-page-margin: 1in
+
+== Executive Summary
+
+This proposal outlines a one-month effort to deliver a Minimum Viable Product (MVP) for the Modo modular kids toy vehicle. The focus is on software development to demonstrate interactive features and validate the concept using off-the-shelf hardware.
+
+**Scope**: $5,000 (labor only), 4 weeks
+**Deliverable**: Functional prototype with interactive displays, motion response, and wireless communication
+
+== Hardware Context
+- **ESP32-S3-LCD-1.47B** (2 units): Front and rear displays
+- **LilyGo T-Watch S3** (1 unit): Bonnet/engine module
+
+== Key Features
+- Animated eyes on the front display (vehicle face/personality)
+- Taillights and customizable license plate on the rear display
+- Animated engine graphics and motion-responsive sounds on the engine module
+- Touch interaction on all modules
+- BLE and ESP-NOW wireless communication between modules
+- IR transmitter for simple vehicle-to-vehicle interaction
+
+== Development Plan
+- **Week 1**: Setup, firmware skeleton, display and touch basics
+- **Week 2**: Core features—animations, motion detection, basic audio
+- **Week 3**: Communication protocols (BLE, ESP-NOW, IR), feature integration
+- **Week 4**: Testing, bug fixes, documentation, and demo
+
+== Budget
+- **Software Development**: $5,000 (50 hours @ $100/hr)
+- No hardware or tool costs included
+
+== Deliverables
+- Working prototype with animated eyes, taillights, license plate, and engine animation with sounds
+- Source code and brief technical documentation
+- Demo script for presentation
+
+== Conclusion
+
+This MVP will validate the Modo concept and provide a foundation for future development. The focused, software-only approach ensures rapid results and clear demonstration of key interactive features. 

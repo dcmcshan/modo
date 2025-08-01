@@ -1,0 +1,10 @@
+[submodule "TTGO_TWatch_Library"]
+	path = TTGO_TWatch_Library
+	url = https://github.com/Xinyuan-LilyGO/TTGO_TWatch_Library.git
+	branch = t-watch-s3
+[submodule "LilyGoLib"]
+	path = LilyGoLib
+	url = https://github.com/Xinyuan-LilyGO/LilyGoLib.git
+[submodule "LilyGoLib-ThirdParty"]
+	path = LilyGoLib-ThirdParty
+	url = https://github.com/Xinyuan-LilyGO/LilyGoLib-ThirdParty.git
