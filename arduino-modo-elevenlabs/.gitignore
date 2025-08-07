@@ -1,0 +1,56 @@
+# Arduino IDE
+*.hex
+*.elf
+*.bin
+*.map
+*.eep
+*.lss
+*.sym
+*.tmp
+*.o
+*.a
+*.d
+*.eeprom
+*.hex
+*.elf
+*.bin
+*.map
+*.eep
+*.lss
+*.sym
+*.tmp
+*.o
+*.a
+*.d
+*.eeprom
+
+# Configuration files with sensitive data
+config.h
+*.env
+secrets.h
+
+# Build directories
+build/
+out/
+Debug/
+Release/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Audio files
+*.mp3
+*.wav
+*.aac
+*.ogg

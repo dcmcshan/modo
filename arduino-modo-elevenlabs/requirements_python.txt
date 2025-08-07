@@ -1,0 +1,17 @@
+# Python dependencies for Arduino Modo ElevenLabs sound generation
+
+# Core dependencies
+numpy>=1.21.0
+requests>=2.25.0
+
+# Audio processing (choose one)
+soundfile>=0.10.0  # Preferred for audio I/O
+# scipy>=1.7.0      # Alternative for audio I/O
+
+# Optional: for enhanced audio processing
+# librosa>=0.8.0    # Advanced audio analysis
+# pydub>=0.25.0     # Audio manipulation
+
+# Development dependencies
+# pytest>=6.0.0     # For testing
+# black>=21.0.0     # Code formatting

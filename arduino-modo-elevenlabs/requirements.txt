@@ -1,0 +1,14 @@
+# Arduino Libraries Required for Arduino Modo ElevenLabs Integration
+
+# Core libraries (usually included with ESP32 board package)
+WiFi
+HTTPClient
+ArduinoJson
+
+# Audio libraries
+ESP8266Audio
+driver/i2s
+
+# Optional libraries for enhanced functionality
+Arduino_JSON
+WiFiClientSecure
