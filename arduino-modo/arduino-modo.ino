@@ -116,8 +116,8 @@ void updateEyePosition(int16_t accel_x, int16_t accel_y, int16_t accel_z) {
     // Positive Y should make eyes look right
     // Eyes move in direction of acceleration (like looking where they're going)
     
-    int iris_offset_x = (int)(accel_y * IMU_SENSITIVITY);   // Y acceleration -> left/right eye movement
-    int iris_offset_y = (int)(-accel_z * IMU_SENSITIVITY);  // Z acceleration -> up/down eye movement (inverted: +Z forward = look up)
+    int iris_offset_x = 0;  // CENTERED - no acceleration   // Y -> left/right (inverted: +Y = left)
+    int iris_offset_y = (int)(-accel_x * IMU_SENSITIVITY);  // X -> up/down (inverted: +X = up)
     
     // Constrain movement within the eye bounds to keep iris inside sclera
     iris_offset_x = constrain(iris_offset_x, -MAX_IRIS_OFFSET, MAX_IRIS_OFFSET);
