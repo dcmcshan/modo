@@ -8,3 +8,15 @@
 [submodule "LilyGoLib-ThirdParty"]
 	path = LilyGoLib-ThirdParty
 	url = https://github.com/Xinyuan-LilyGO/LilyGoLib-ThirdParty.git
+[submodule "M5AtomS3"]
+	path = M5AtomS3
+	url = https://github.com/m5stack/M5AtomS3.git
+[submodule "M5Atomic-EchoBase"]
+	path = M5Atomic-EchoBase
+	url = https://github.com/m5stack/M5Atomic-EchoBase
+[submodule "external/AtomS3-cp"]
+	path = external/AtomS3-cp
+	url = https://github.com/hongvin/AtomS3
+[submodule "eyes-128x32/esp32-eyes"]
+	path = eyes-128x32/esp32-eyes
+	url = https://github.com/playfultechnology/esp32-eyes.git
